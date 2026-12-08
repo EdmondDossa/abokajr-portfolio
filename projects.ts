@@ -104,7 +104,7 @@ export const PROJECTS: Project[] = [
     title: 'All Sign Customizer',
     brand: '#10b981',
     kind: { fr: 'App Shopify & plugin WooCommerce', en: 'Shopify app & WooCommerce plugin' },
-    period: { fr: '02/2024 – aujourd’hui · Vertim Coders', en: '02/2024 – present · Vertim Coders' },
+    period: { fr: '02/2024 – 09/2026 · Vertim Coders', en: '02/2024 – 09/2026 · Vertim Coders' },
     year: '2024',
     role: { fr: 'Développeur full stack dans l’équipe produit', en: 'Full stack developer on the product team' },
     tagline: {
@@ -117,13 +117,13 @@ export const PROJECTS: Project[] = [
     },
     highlights: {
       fr: [
-        'Éditeur visuel en Vue 3 et Fabric.js : formes, textes multiples, polices Google et TTF, import d’image avec détourage automatique.',
+        'Éditeur visuel en Vue 3 et Konva : formes, textes multiples, polices Google et TTF, import d’image avec détourage automatique.',
         'Tarification dynamique selon les lettres, les dimensions, la surface, le volume et le matériau. Le mode « preset » verrouille ce que le client peut modifier.',
         'Fichiers de production SVG, PDF, PNG et JPEG générés automatiquement et joints à la commande.',
         'Un même moteur, deux intégrations : app Shopify (Remix, Polaris, Prisma, PostgreSQL, extensions de thème et d’admin) et plugin WooCommerce.',
       ],
       en: [
-        'Vue 3 + Fabric.js visual editor: shapes, multiple text areas, Google and TTF fonts, image upload with automatic background removal.',
+        'Vue 3 + Konva visual editor: shapes, multiple text areas, Google and TTF fonts, image upload with automatic background removal.',
         'Dynamic pricing by letters, dimensions, area, volume and material. Preset mode locks what customers can edit.',
         'SVG, PDF, PNG and JPEG production files generated automatically and attached to the order.',
         'One engine, two integrations: a Shopify app (Remix, Polaris, Prisma, PostgreSQL, theme and admin extensions) and a WooCommerce plugin.',
@@ -133,7 +133,7 @@ export const PROJECTS: Project[] = [
       { value: 'Shopify', label: { fr: 'App Store, depuis 09/2024', en: 'App Store, since 09/2024' } },
       { value: '1 500+', label: { fr: 'téléchargements WordPress.org', en: 'WordPress.org downloads' } },
     ],
-    stack: ['Vue 3', 'Fabric.js', 'opentype.js', 'Remix', 'Shopify Polaris', 'Prisma', 'PostgreSQL', 'PHP', 'WooCommerce'],
+    stack: ['Vue 3', 'Konva', 'opentype.js', 'Remix', 'Shopify Polaris', 'Prisma', 'PostgreSQL', 'PHP', 'WooCommerce'],
     links: [
       { label: { fr: 'Site officiel', en: 'Website' }, url: 'https://allsigncustomizer.com' },
       { label: { fr: 'Shopify App Store', en: 'Shopify App Store' }, url: 'https://apps.shopify.com/all-signs-options' },
@@ -163,21 +163,21 @@ export const PROJECTS: Project[] = [
       {
         src: '/projects/all-sign-customizer/pricing',
         device: 'desktop',
-        frame: 'allsigncustomizer.com',
-        label: { fr: 'Tarification', en: 'Pricing engine' },
+        frame: 'signsdesigner.us',
+        label: { fr: 'Offres & tarifs', en: 'Plans & pricing' },
         caption: {
-          fr: 'Les modèles de prix : par lettre, dimensions, surface, volume, longueur de matériau et options.',
-          en: 'Pricing models: per letter, dimensions, area, volume, material length and options.',
+          fr: 'Les formules Free et Pro d’ASO pour WooCommerce, facturées par domaine.',
+          en: 'The Free and Pro plans of ASO for WooCommerce, billed per domain.',
         },
       },
       {
         src: '/projects/all-sign-customizer/files',
         device: 'desktop',
-        frame: 'allsigncustomizer.com',
+        frame: 'signsdesigner.us',
         label: { fr: 'Fichiers de production', en: 'Production files' },
         caption: {
-          fr: 'SVG, PDF, PNG et récapitulatif du design joints automatiquement à chaque commande.',
-          en: 'SVG, PDF, PNG and a design recap attached automatically to every order.',
+          fr: 'SVG et PDF (Pro) plus PNG, avec traits de découpe pour les formes et les stickers, et un fichier par face pour les enseignes double face.',
+          en: 'SVG and PDF (Pro) plus PNG, with cut lines for shaped signs and stickers, and one file per side for double-sided signs.',
         },
       },
     ],
@@ -187,7 +187,7 @@ export const PROJECTS: Project[] = [
     title: 'Signs Designer',
     brand: '#a855f7',
     kind: { fr: 'Plateforme produit · Configurateur néon WooCommerce', en: 'Product platform · WooCommerce neon configurator' },
-    period: { fr: '07/2023 – aujourd’hui · Vertim Coders', en: '07/2023 – present · Vertim Coders' },
+    period: { fr: '07/2023 – 09/2026 · Vertim Coders', en: '07/2023 – 09/2026 · Vertim Coders' },
     year: '2023',
     role: { fr: 'Principal contributeur du configurateur néon, développement du site', en: 'Main contributor to the neon configurator, website development' },
     tagline: {
@@ -201,13 +201,13 @@ export const PROJECTS: Project[] = [
     highlights: {
       fr: [
         'Configurateur néon et lettres lumineuses : texte, police, taille, couleurs et dégradés, fond, aperçu allumé ou éteint, cotes affichées en direct.',
-        'Moteur géométrique en Vue 3, Fabric.js, maker.js et clipper-lib : contours, découpes (lettres, contour, caisson, rail), précision au millimètre.',
+        'Moteur géométrique en Vue 3, Konva, maker.js et clipper-lib : contours, découpes (lettres, contour, caisson, rail), précision au millimètre.',
         'Plusieurs modèles de prix (par lettre, largeur ou hauteur fixe, avancé), export SVG, e-mail au fabricant et estimation d’expédition volumétrique.',
         'Site produit : démos en ligne, documentation, offres Starter et Pro.',
       ],
       en: [
         'Neon and channel letter configurator: text, font, size, colours and gradients, backboard, lights on/off preview, live dimensions.',
-        'Geometry engine built with Vue 3, Fabric.js, maker.js and clipper-lib: outlines, cut types (letters, contour, box, raceway), millimetre precision.',
+        'Geometry engine built with Vue 3, Konva, maker.js and clipper-lib: outlines, cut types (letters, contour, box, raceway), millimetre precision.',
         'Several pricing models (per letter, fixed width or height, advanced), SVG export, manufacturer e-mail and volumetric shipping estimate.',
         'Product website: live demos, documentation, Starter and Pro plans.',
       ],
@@ -217,7 +217,7 @@ export const PROJECTS: Project[] = [
       { value: '40+', label: { fr: 'boutiques actives', en: 'active stores' } },
       { value: '5/5', label: { fr: 'note WordPress.org', en: 'WordPress.org rating' } },
     ],
-    stack: ['Vue 3', 'Fabric.js', 'maker.js', 'clipper-lib', 'Element Plus', 'Tailwind CSS', 'PHP', 'WooCommerce', 'WordPress REST API'],
+    stack: ['Vue 3', 'Konva', 'maker.js', 'clipper-lib', 'Element Plus', 'Tailwind CSS', 'PHP', 'WooCommerce', 'WordPress REST API'],
     links: [
       { label: { fr: 'Signs Designer', en: 'Signs Designer' }, url: 'https://signsdesigner.us' },
       { label: { fr: 'Démo en ligne', en: 'Live demo' }, url: 'https://demos.signsdesigner.us/ncpc-live-demo/' },
