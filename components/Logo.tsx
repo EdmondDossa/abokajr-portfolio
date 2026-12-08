@@ -1,5 +1,6 @@
 import React from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
+import { DUR, EASE, STAGGER } from './motion/tokens';
 
 /** Monogramme ABJ : les traits se dessinent au chargement. */
 const STROKES = [
@@ -23,7 +24,7 @@ const Logo: React.FC<{ size?: number; className?: string }> = ({ size = 36, clas
             className={stroke.accent ? 'stroke-accent' : 'stroke-fg'}
             initial={{ pathLength: reduce ? 1 : 0 }}
             animate={{ pathLength: 1 }}
-            transition={{ duration: 0.7, delay: 0.15 + i * 0.12, ease: 'easeInOut' }}
+            transition={{ duration: DUR.enter, delay: 0.15 + i * STAGGER * 2, ease: EASE }}
           />
         ))}
       </g>

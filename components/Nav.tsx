@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Download, Menu, X } from 'lucide-react';
 import Logo from './Logo';
+import { DUR, EASE } from './motion/tokens';
 import { PROFILE, UI } from '../content';
 import type { Lang } from '../types';
 
@@ -124,7 +125,7 @@ const Nav: React.FC<Props> = ({ lang, onLangChange }) => {
             initial={{ opacity: 0, y: -8 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -8 }}
-            transition={{ duration: 0.25 }}
+            transition={{ duration: DUR.micro, ease: EASE }}
             className="h-[calc(100dvh-4rem)] border-t border-line bg-ink px-5 pt-6 lg:hidden"
           >
             <ul className="flex flex-col">

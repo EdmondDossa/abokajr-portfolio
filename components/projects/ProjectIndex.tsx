@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { AnimatePresence, motion, useMotionValue, useSpring } from 'framer-motion';
 import { ArrowDownRight } from 'lucide-react';
 import { shotFiles } from './Frames';
+import { DUR, EASE_EXIT } from '../motion/tokens';
 import type { Lang, Project } from '../../types';
 
 /**
@@ -42,7 +43,7 @@ const ProjectIndex: React.FC<{ projects: Project[]; lang: Lang; label: string }>
               <span className="font-mono text-sm text-faint tabular-nums">{String(i + 1).padStart(2, '0')}</span>
               <span className="flex min-w-0 items-center gap-3">
                 <span aria-hidden className="size-2 shrink-0 rounded-full" style={{ background: project.brand }} />
-                <span className="truncate text-2xl font-medium tracking-tight transition-transform duration-500 ease-[cubic-bezier(.22,1,.36,1)] group-hover:translate-x-2 sm:text-3xl">
+                <span className="truncate text-xl font-medium tracking-tight transition-transform duration-500 ease-[cubic-bezier(.22,1,.36,1)] group-hover:translate-x-2 sm:text-3xl">
                   {project.title}
                 </span>
               </span>
@@ -68,7 +69,7 @@ const ProjectIndex: React.FC<{ projects: Project[]; lang: Lang; label: string }>
                 key={preview.id}
                 initial={{ opacity: 0, scale: 0.85, rotate: -4 }}
                 animate={{ opacity: 1, scale: 1, rotate: 0 }}
-                exit={{ opacity: 0, scale: 0.9, transition: { duration: 0.15 } }}
+                exit={{ opacity: 0, scale: 0.9, transition: { duration: DUR.micro, ease: EASE_EXIT } }}
                 transition={{ type: 'spring', stiffness: 300, damping: 26 }}
                 className={`absolute -translate-y-1/2 translate-x-8 overflow-hidden rounded-xl bg-white shadow-2xl shadow-black/60 ring-1 ring-white/10 ${
                   previewShot.device === 'phone' ? 'w-40' : 'w-80'

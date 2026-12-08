@@ -1,6 +1,7 @@
 import React, { useRef } from 'react';
 import { motion, useMotionValue, useReducedMotion, useSpring, useTransform } from 'framer-motion';
 import { BrowserFrame, PhoneFrame, ShotImage } from '../projects/Frames';
+import { DUR, EASE } from '../motion/tokens';
 import { PROJECTS } from '../../projects';
 import type { Lang } from '../../types';
 
@@ -33,7 +34,7 @@ const HeroShowcase: React.FC<{ lang: Lang }> = ({ lang }) => {
   const enter = (delay: number) => ({
     initial: { opacity: 0, y: reduce ? 0 : 40 },
     animate: { opacity: 1, y: 0 },
-    transition: { duration: 1, delay, ease: [0.22, 1, 0.36, 1] as const },
+    transition: { duration: DUR.slow, delay, ease: EASE },
   });
 
   return (

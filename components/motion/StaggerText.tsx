@@ -1,5 +1,6 @@
 import React from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
+import { DUR, EASE, STAGGER } from './tokens';
 
 /**
  * Inspiré de « Stagger Text Rise » (Originkit) : chaque mot remonte depuis
@@ -14,7 +15,7 @@ interface Props {
   inView?: boolean;
 }
 
-const StaggerText: React.FC<Props> = ({ text, className, delay = 0, stagger = 0.06, inView = false }) => {
+const StaggerText: React.FC<Props> = ({ text, className, delay = 0, stagger = STAGGER, inView = false }) => {
   const reduce = useReducedMotion();
   const words = text.split(' ');
   const trigger = inView ? { whileInView: 'shown', viewport: { once: true, amount: 0.6 } } : { animate: 'shown' };
@@ -36,7 +37,7 @@ const StaggerText: React.FC<Props> = ({ text, className, delay = 0, stagger = 0.
                 hidden: reduce ? { opacity: 0 } : { y: '105%' },
                 shown: reduce ? { opacity: 1 } : { y: '0%' },
               }}
-              transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
+              transition={{ duration: DUR.enter, ease: EASE }}
             >
               {word}
             </motion.span>

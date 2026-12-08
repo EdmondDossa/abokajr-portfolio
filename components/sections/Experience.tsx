@@ -2,6 +2,7 @@ import React from 'react';
 import { motion, useReducedMotion, useScroll } from 'framer-motion';
 import { ArrowUpRight, GraduationCap } from 'lucide-react';
 import Reveal from '../motion/Reveal';
+import StaggerText from '../motion/StaggerText';
 import SectionLabel from './SectionLabel';
 import { EDUCATION, EXPERIENCES, UI } from '../../content';
 import type { Lang } from '../../types';
@@ -17,7 +18,16 @@ const Experience: React.FC<{ lang: Lang }> = ({ lang }) => {
       <div className="mx-auto grid max-w-6xl gap-14 px-5 py-24 sm:px-8 sm:py-32 lg:grid-cols-[18rem_1fr] lg:gap-20">
         <div className="lg:sticky lg:top-28 lg:self-start">
           <SectionLabel index="03">{t.label}</SectionLabel>
-          <h2 className="text-5xl font-semibold tracking-[-0.04em]">{t.title}</h2>
+          <h2 className="text-[clamp(2.25rem,4.5vw,3.25rem)] font-semibold leading-[1.05] tracking-[-0.04em]">
+            <StaggerText key={`${lang}-e1`} text={t.title} inView className="block" />
+            <StaggerText
+              key={`${lang}-e2`}
+              text={t.titleAccent}
+              inView
+              delay={0.2}
+              className="block font-serif font-normal italic tracking-[-0.02em] text-accent"
+            />
+          </h2>
 
           <h3 className="mt-14 flex items-center gap-2 font-mono text-xs uppercase tracking-[0.18em] text-faint">
             <GraduationCap className="size-4" /> {t.education}

@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
+import { DUR, EASE, EASE_EXIT } from './tokens';
 
 /**
  * Inspiré de « Text Carousel » (Originkit) : un mot remplace le précédent en
@@ -29,8 +30,8 @@ const RotatingWords: React.FC<{ words: readonly string[]; className?: string; in
           className="col-start-1 row-start-1 whitespace-nowrap"
           initial={{ y: '100%', opacity: 0 }}
           animate={{ y: '0%', opacity: 1 }}
-          exit={{ y: '-100%', opacity: 0, transition: { duration: 0.3, ease: [0.4, 0, 1, 1] } }}
-          transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
+          exit={{ y: '-100%', opacity: 0, transition: { duration: DUR.micro, ease: EASE_EXIT } }}
+          transition={{ duration: DUR.swap, ease: EASE }}
         >
           {words[index]}
         </motion.span>

@@ -4,6 +4,7 @@ import { Download } from 'lucide-react';
 import DotField from '../motion/DotField';
 import StaggerText from '../motion/StaggerText';
 import RotatingWords from '../motion/RotatingWords';
+import { DUR, EASE } from '../motion/tokens';
 import ArrowLink from '../ArrowLink';
 import HeroShowcase from './HeroShowcase';
 import { GitHubIcon, LinkedInIcon } from '../icons';
@@ -13,7 +14,7 @@ import type { Lang } from '../../types';
 const fadeUp = (delay: number, reduce: boolean | null) => ({
   initial: { opacity: 0, y: reduce ? 0 : 16 },
   animate: { opacity: 1, y: 0 },
-  transition: { duration: 0.8, delay, ease: [0.22, 1, 0.36, 1] as const },
+  transition: { duration: DUR.enter, delay, ease: EASE },
 });
 
 const Hero: React.FC<{ lang: Lang }> = ({ lang }) => {

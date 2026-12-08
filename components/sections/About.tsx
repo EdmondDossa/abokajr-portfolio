@@ -9,7 +9,7 @@ const About: React.FC<{ lang: Lang }> = ({ lang }) => {
   const t = UI[lang].about;
 
   return (
-    <section id="about" aria-labelledby="about-title" className="mx-auto max-w-6xl px-5 py-24 sm:px-8 sm:py-32">
+    <section id="about" aria-labelledby="about-title" className="mx-auto max-w-6xl px-5 pt-24 pb-0 sm:px-8 sm:pt-32">
       <SectionLabel index="01">{t.label}</SectionLabel>
       <h2 id="about-title" className="sr-only">
         {t.label}
@@ -30,7 +30,7 @@ const About: React.FC<{ lang: Lang }> = ({ lang }) => {
                 width={455}
                 height={607}
                 loading="lazy"
-                className="aspect-[4/4.4] w-full object-cover object-top grayscale-[35%] transition duration-700 hover:grayscale-0"
+                className="aspect-[4/4.4] w-full object-cover object-top grayscale-[35%] transition duration-500 hover:grayscale-0"
               />
               <figcaption className="border-t border-line px-5 py-4">
                 <p className="font-medium">{PROFILE.name}</p>
