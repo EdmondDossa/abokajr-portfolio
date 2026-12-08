@@ -52,7 +52,7 @@ export const UI = {
       text: "Je construis des produits, pas seulement des écrans. J'analyse le besoin, je conçois l'architecture et les données, je développe l'API et l'interface, puis je déploie et je maintiens. Mon terrain : les éditeurs visuels exigeants, les SaaS métier et les logiciels qui doivent tenir même quand la connexion ne suit pas.",
       facts: [
         { label: "Basé à", value: "Cotonou, Bénin · remote" },
-        { label: "Poste actuel", value: "Full stack chez Vertim Coders" },
+        { label: "Disponibilité", value: "Ouvert aux opportunités" },
         { label: "Formation", value: "Master Architecture Logicielle, ESGIS" },
         { label: "Langues", value: "Français, anglais" },
       ],
@@ -62,7 +62,7 @@ export const UI = {
       title: "Des produits utilisés,",
       titleAccent: "pas des maquettes.",
       intro:
-        "Cinq produits en production sur lesquels je travaille, du besoin métier jusqu’à la mise en ligne.",
+        "Cinq produits en production, menés du besoin métier jusqu’à la mise en ligne.",
       index: "Sommaire des projets",
       need: "Le besoin",
       built: "Ce que j’ai construit",
@@ -79,10 +79,15 @@ export const UI = {
     },
     experience: {
       label: "Parcours",
-      title: "Expérience",
+      title: "Où j’ai appris",
+      titleAccent: "à livrer.",
       education: "Formation",
     },
-    skills: { label: "Compétences", title: "Ma boîte à outils" },
+    skills: {
+      label: "Compétences",
+      title: "Les outils",
+      titleAccent: "que j’utilise au quotidien.",
+    },
     contact: {
       label: "Contact",
       title: "Un poste, une mission,",
@@ -136,7 +141,7 @@ export const UI = {
       text: "I build products, not just screens. I analyse the need, design the architecture and the data, build the API and the interface, then deploy and maintain. My playground: demanding visual editors, business SaaS and software that keeps working when the connection does not.",
       facts: [
         { label: "Based in", value: "Cotonou, Benin · remote" },
-        { label: "Currently", value: "Full stack at Vertim Coders" },
+        { label: "Availability", value: "Open to opportunities" },
         {
           label: "Education",
           value: "Master's in Software Architecture, ESGIS",
@@ -149,7 +154,7 @@ export const UI = {
       title: "Products people use,",
       titleAccent: "not mockups.",
       intro:
-        "Five products in production that I work on, from the business need all the way to launch.",
+        "Five products in production, taken from the business need all the way to launch.",
       index: "Project index",
       need: "The need",
       built: "What I built",
@@ -166,10 +171,15 @@ export const UI = {
     },
     experience: {
       label: "Journey",
-      title: "Experience",
+      title: "Where I learned",
+      titleAccent: "to ship.",
       education: "Education",
     },
-    skills: { label: "Skills", title: "My toolbox" },
+    skills: {
+      label: "Skills",
+      title: "The tools",
+      titleAccent: "I use every day.",
+    },
     contact: {
       label: "Contact",
       title: "A role, a contract,",
@@ -188,34 +198,6 @@ export const UI = {
 
 export const EXPERIENCES: Experience[] = [
   {
-    company: "Vertim Coders",
-    url: "https://vertimcoders.com",
-    role: {
-      fr: "Développeur full stack web & mobile",
-      en: "Full stack web & mobile developer",
-    },
-    period: { fr: "07/2023 – aujourd’hui", en: "07/2023 – present" },
-    location: { fr: "Cotonou, Bénin", en: "Cotonou, Benin" },
-    summary: {
-      fr: "Éditeur d’apps Shopify et de plugins WordPress vendus à l’international.",
-      en: "Publisher of Shopify apps and WordPress plugins sold worldwide.",
-    },
-    highlights: {
-      fr: [
-        "Développe et maintient les configurateurs d’enseignes de l’entreprise, All Sign Customizer et Neon Channel Product Customizer, publiés sur le Shopify App Store et WordPress.org.",
-        "Conçoit des éditeurs visuels en Vue 3 et Fabric.js : rendu en temps réel, calcul de prix, export de fichiers de production.",
-        "Intègre les plateformes e-commerce : API REST WordPress, hooks WooCommerce, app Shopify en Remix avec Prisma et PostgreSQL.",
-        "Participe à l’analyse des besoins clients, au cahier des charges et à l’optimisation des performances.",
-      ],
-      en: [
-        "Build and maintain the company’s sign configurators, All Sign Customizer and Neon Channel Product Customizer, published on the Shopify App Store and WordPress.org.",
-        "Design Vue 3 + Fabric.js visual editors: real-time rendering, price calculation, production file export.",
-        "Integrate e-commerce platforms: WordPress REST API, WooCommerce hooks, Remix Shopify app with Prisma and PostgreSQL.",
-        "Take part in client requirements analysis, specifications and performance optimisation.",
-      ],
-    },
-  },
-  {
     company: "Freelance",
     role: {
       fr: "Développeur full stack indépendant",
@@ -224,19 +206,77 @@ export const EXPERIENCES: Experience[] = [
     period: { fr: "02/2025 – aujourd’hui", en: "02/2025 – present" },
     location: { fr: "Remote", en: "Remote" },
     summary: {
-      fr: "Produits menés en parallèle, seul ou en petite équipe.",
-      en: "Products run alongside my job, solo or in small teams.",
+      fr: "Produits menés seul ou en petite équipe, de l’architecture à la mise en ligne.",
+      en: "Products run solo or in small teams, from architecture to launch.",
     },
     highlights: {
       fr: [
-        "Souaba One : développeur backend principal de l’API NestJS du SaaS hôtelier.",
-        "TonBookTout : application mobile Flutter et API Laravel de prise de rendez-vous.",
-        "School Suite : conception et développement de trois applications de gestion scolaire.",
+        "Souaba One : développeur backend principal de l’API NestJS du SaaS hôtelier.",
+        "TonBookTout : application mobile Flutter et API Laravel de prise de rendez-vous.",
+        "School Suite : conception et développement de trois applications de gestion scolaire.",
       ],
       en: [
         "Souaba One: lead backend developer of the hotel SaaS NestJS API.",
         "TonBookTout: Flutter mobile app and Laravel booking API.",
         "School Suite: design and development of three school management applications.",
+      ],
+    },
+  },
+  {
+    company: "DeafSync",
+    url: "https://deafsync.com",
+    role: {
+      fr: "Développeur full stack",
+      en: "Full stack developer",
+    },
+    period: { fr: "10/2026 – 11/2026", en: "10/2026 – 11/2026" },
+    location: { fr: "Abomey-Calavi, Bénin", en: "Abomey-Calavi, Benin" },
+    summary: {
+      fr: "Startup béninoise qui développe des outils d’IA pour la traduction en langue des signes et l’inclusion des personnes sourdes.",
+      en: "Beninese startup building AI tools for sign language translation and the inclusion of deaf people.",
+    },
+    highlights: {
+      fr: [
+        "Testé l’API REST qui alimente HandVoice, l’outil de traduction en langue des signes : parcours des endpoints, validation des réponses et des cas d’erreur.",
+        "Recette de l’application mobile HandVoice et remontée documentée des anomalies à l’équipe.",
+        "Proposé des améliorations fonctionnelles et d’ergonomie sur l’application, à partir des tests menés.",
+        "Appris les bases de Python, langage de la stack back-end de l’équipe.",
+      ],
+      en: [
+        "Tested the REST API behind HandVoice, the sign language translation tool: walked the endpoints, checked responses and error cases.",
+        "Ran acceptance testing on the HandVoice mobile app and documented the issues found for the team.",
+        "Suggested feature and UX improvements for the app, based on the testing carried out.",
+        "Learned the basics of Python, the language of the team’s back-end stack.",
+      ],
+    },
+  },
+  {
+    company: "Vertim Coders",
+    url: "https://vertimcoders.com",
+    role: {
+      fr: "Développeur full stack web & mobile",
+      en: "Full stack web & mobile developer",
+    },
+    period: { fr: "07/2023 – 09/2026", en: "07/2023 – 09/2026" },
+    location: { fr: "Cotonou, Bénin", en: "Cotonou, Benin" },
+    summary: {
+      fr: "Éditeur d’apps Shopify et de plugins WordPress vendus à l’international.",
+      en: "Publisher of Shopify apps and WordPress plugins sold worldwide.",
+    },
+    highlights: {
+      fr: [
+        "Développé et maintenu les configurateurs d’enseignes de l’entreprise, All Sign Customizer et Neon Channel Product Customizer, publiés sur le Shopify App Store et WordPress.org.",
+        "Conçu des éditeurs visuels en Vue 3 et Konva : rendu en temps réel, calcul de prix, export de fichiers de production.",
+        "Migré le moteur canvas des deux configurateurs de Fabric.js vers Konva, sans régression pour les boutiques en production.",
+        "Intégré les plateformes e-commerce : API REST WordPress, hooks WooCommerce, app Shopify en Remix avec Prisma et PostgreSQL.",
+        "Participé à l’analyse des besoins clients, au cahier des charges et à l’optimisation des performances.",
+      ],
+      en: [
+        "Built and maintained the company’s sign configurators, All Sign Customizer and Neon Channel Product Customizer, published on the Shopify App Store and WordPress.org.",
+        "Designed Vue 3 + Konva visual editors: real-time rendering, price calculation, production file export.",
+        "Migrated the canvas engine of both configurators from Fabric.js to Konva, with no regression for live stores.",
+        "Integrated e-commerce platforms: WordPress REST API, WooCommerce hooks, Remix Shopify app with Prisma and PostgreSQL.",
+        "Took part in client requirements analysis, specifications and performance optimisation.",
       ],
     },
   },
@@ -301,7 +341,8 @@ export const SKILL_GROUPS: SkillGroup[] = [
       "Next.js",
       "Vue 3",
       "Tailwind CSS",
-      "Fabric.js (canvas)",
+      "Konva (canvas)",
+      "Fabric.js",
       "Framer Motion",
     ],
   },
